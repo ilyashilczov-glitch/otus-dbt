@@ -23,4 +23,4 @@ GROUP BY
     users.user_id,
     users.first_name || users.last_name,
     users.email
-;
+    
