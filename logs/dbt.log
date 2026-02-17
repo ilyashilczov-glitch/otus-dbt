@@ -1,0 +1,30 @@
+[0m19:17:03.045693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000237F346D550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000237F1318050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000237F5887C50>]}
+
+
+============================== 19:17:03.051946 | 41fd2f6a-6463-4c67-b685-010e8979c9f4 ==============================
+[0m19:17:03.051946 [info ] [MainThread]: Running with dbt=1.11.5
+[0m19:17:03.052375 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\pc\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:17:03.059048 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\pc\.dbt
+[0m19:17:23.312767 [debug] [MainThread]: Starter project path: d:\homework\otus-dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m19:17:23.320157 [info ] [MainThread]: 
+Your new dbt project "OtusHW" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:17:23.320564 [info ] [MainThread]: Setting up your profile.
+[0m19:19:23.525812 [info ] [MainThread]: Profile OtusHW written to C:\Users\pc\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m19:19:23.526598 [debug] [MainThread]: Command `dbt init` succeeded at 19:19:23.526509 after 140.55 seconds
+[0m19:19:23.526825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000237F58BE780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000237F58BA570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000237F4653CE0>]}
+[0m19:19:23.527060 [debug] [MainThread]: Flushing usage events
+[0m19:19:24.577936 [debug] [MainThread]: An error was encountered while trying to flush usage events
